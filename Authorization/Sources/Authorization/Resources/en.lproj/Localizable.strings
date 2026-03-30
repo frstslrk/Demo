@@ -1,0 +1,15 @@
+"authorization.login_placeholder" = "Login";
+"authorization.password_placeholder" = "Password";
+"authorization.forgot_password" = "Forgot password?";
+"authorization.loading" = "Loading…";
+"authorization.continue" = "Continue";
+"authorization.success" = "Success";
+"authorization.error.email_required" = "Email is required.";
+"authorization.error.password_required" = "Password is required.";
+"authorization.error.invalid_credentials" = "Invalid email or password.";
+"authorization.login.cta" = "Log in";
+"authorization.login.signup_prefix" = "Don't have an account?";
+"authorization.login.signup_action" = "Sign up";
+"authorization.login.signup_alert_title" = "Sign up";
+"authorization.login.signup_alert_message" = "This functionality is not ready yet.";
+"authorization.login.signup_alert_button" = "OK";

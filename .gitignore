@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+DerivedData/
+.swiftpm/
+SourcePackages/
+Packages/
+xcuserdata/
+*.xcuserstate
+.netrc
